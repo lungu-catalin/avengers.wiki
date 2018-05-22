@@ -1,4 +1,3 @@
-# Documentación
-* Como empezar
-# Instalación del programa
-* Requisitos
+### Documentación
+### Instalación del programa
+### Requisitos
